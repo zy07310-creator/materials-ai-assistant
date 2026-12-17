@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "source": "paper1.pdf",
+    "page": 4,
+    "question": "paper1.pdf 中制备 NiO 空穴传输层使用的是什么方法，沉积腔室的本底气压是多少？",
+    "answer": "离子束溅射（ion-beam sputtering），腔室本底气压为 4×10^-2 Pa。",
+    "unanswerable": false
+  },
+  {
+    "id": 2,
+    "source": "paper1.pdf",
+    "page": 14,
+    "question": "paper1.pdf 中 300 °C 空气退火后，NiO 薄膜的霍尔载流子迁移率最高提升到多少？",
+    "answer": "霍尔载流子迁移率最高提升至 52.56 cm² V⁻¹ s⁻¹（电阻率从 10^-4 降至 10^-5 Ohm·cm）。",
+    "unanswerable": false
+  },
+  {
+    "id": 3,
+    "source": "paper1.pdf",
+    "page": 8,
+    "question": "paper1.pdf 中 300 °C 退火的 NiO 薄膜在 900 nm 波长处的透过率是多少？柔性钙钛矿太阳能电池使用的 PET 基底厚度是多少？",
+    "answer": "300 °C NiO 在 900 nm 处的透过率为 92.5%（第 8 页）；柔性 PET 基底厚度为 125 µm（125 micron，第 12–13 页）。",
+    "unanswerable": false
+  },
+  {
+    "id": 4,
+    "source": "paper1.pdf",
+    "page": 12,
+    "question": "paper1.pdf 中制备的大面积钙钛矿光伏组件由多少个串联子电池组成，其有效面积是多少？",
+    "answer": "由 12 个串联子电池组成，有效面积为 54.5 cm²（第 12–13 页）。",
+    "unanswerable": false
+  },
+  {
+    "id": 5,
+    "source": "paper2.pdf",
+    "page": 13,
+    "question": "paper2.pdf 中单晶 NMC811 正极组装成 2 Ah 软包电池后，稳定循环多少次，容量保持率是多少？",
+    "answer": "稳定循环 1000 次后，容量保持率为 69.1%。",
+    "unanswerable": false
+  },
+  {
+    "id": 6,
+    "source": "paper2.pdf",
+    "page": 13,
+    "question": "paper2.pdf 中 2 Ah NMC811/石墨全电池测试所用的电化学电压窗口和充放电倍率/电流分别是多少？",
+    "answer": "电压窗口为 2.6–4.2 V vs. graphite，倍率为 C/3（电流 660 mA）。",
+    "unanswerable": false
+  },
+  {
+    "id": 7,
+    "source": "paper2.pdf",
+    "page": 6,
+    "question": "paper2.pdf 指出富镍 NMC 单晶在多少尺寸以下时，内部微裂纹能够保持稳定？",
+    "answer": "3.5 µm 以下。",
+    "unanswerable": false
+  },
+  {
+    "id": 8,
+    "source": "paper2.pdf",
+    "page": 4,
+    "question": "paper2.pdf 中间产物 TMO 包含哪两种混合相？哪种相中的 Ni 含量更高？",
+    "answer": "包含岩盐相（rock salt）和尖晶石相（spinel），其中岩盐相（rock salt phase）中的 Ni 含量更高（第 4 页、第 10 页）。",
+    "unanswerable": false
+  },
+  {
+    "id": 9,
+    "source": "paper3.pdf",
+    "page": 1,
+    "question": "paper3.pdf 中等原子比 Zr-Nb-Ti-V-Hf 高熵合金铸锭是用什么熔炼方法制备的？",
+    "answer": "电弧熔炼（arc melting）和悬浮熔炼（levitation melting）。",
+    "unanswerable": false
+  },
+  {
+    "id": 10,
+    "source": "paper3.pdf",
+    "page": 2,
+    "question": "paper3.pdf 中用 V 替代 Ta 后，按组成元素加权平均计算的合金熔点是多少？需要考虑哪些竞争的 C15 Laves 相？",
+    "answer": "加权平均计算熔点为 2025 °C（即 2298 K，第 2–3 页）；竞争的 C15 Laves 相为 V2Zr 和 V2Hf。",
+    "unanswerable": false
+  },
+  {
+    "id": 11,
+    "source": "paper3.pdf",
+    "page": 5,
+    "question": "paper3.pdf 中通过高分辨显微图像（平均 18 次测量）测得的 Zr-Nb-Ti-V-Hf 晶格常数是多少？",
+    "answer": "0.346 ± 0.020 nm。",
+    "unanswerable": false
+  },
+  {
+    "id": 12,
+    "source": "paper4.pdf",
+    "page": 5,
+    "question": "paper4.pdf 中 LAGP 粉体是通过什么方法合成的，其颗粒平均尺寸大约是多少？",
+    "answer": "溶胶-凝胶法（sol-gel method），平均粒径约为 0.65 µm（统计均值 0.649 ± 0.317 µm，第 5–6 页）。",
+    "unanswerable": false
+  },
+  {
+    "id": 13,
+    "source": "paper4.pdf",
+    "page": 32,
+    "question": "paper4.pdf 中对 LAGP 进行放电等离子烧结（SPS）时设置了哪四个烧结温度？升温速率和压力分别是多少？",
+    "answer": "四个烧结温度为 650 °C、665 °C、680 °C 和 700 °C；升温速率为 1 °C/s，压力为 100 MPa。",
+    "unanswerable": false
+  },
+  {
+    "id": 14,
+    "source": "paper4.pdf",
+    "page": 20,
+    "question": "paper4.pdf 得出在哪个 SPS 烧结温度下 LAGP 获得最优离子电导率？此时晶间相主要由哪些相混合组成且哪个相占主导？",
+    "answer": "680 °C SPS 烧结温度；晶间相是 Li4P2O7 和 OPLA（Li9Al3(P2O7)2(PO4)3）的混合相，680 °C 时无序 OPLA 相占主导。",
+    "unanswerable": false
+  },
+  {
+    "id": 15,
+    "source": "paper4.pdf",
+    "page": 11,
+    "question": "paper4.pdf 中当烧结温度从 650 °C 升高到 665 °C 时，晶间区域的迂曲度（tortuosity）如何变化？更高温度时又是什么情况？",
+    "answer": "从 6.2 降低到 2.2；在更高烧结温度下变为无穷大（infinite，无法形成连续锂离子通道）。",
+    "unanswerable": false
+  },
+  {
+    "id": 16,
+    "source": "paper5.pdf",
+    "page": 7,
+    "question": "paper5.pdf 中未掺杂（pristine）的 BiCuSeO 样品在 873 K 下的热电优值 zT 范围是多少？Sm 掺杂后的 zT 是变高还是变低了？",
+    "answer": "未掺杂样品在 873 K 下 zT 为 0.5–0.6，Sm 掺杂样品的 zT 值低于未掺杂样品。",
+    "unanswerable": false
+  },
+  {
+    "id": 17,
+    "source": "paper5.pdf",
+    "page": 6,
+    "question": "paper5.pdf 为什么认为不能无歧义地用 XPS 确定 Sm-doped BiCuSeO 中 Sm2+/Sm3+ 的比例？",
+    "answer": "因为 Sm 的 XPS 谱存在复杂的多重双峰（multidoublets）结构，且 Sm3+ 与 Sm2+ 结合能差异较小，无法无歧义确定比例（第 6 页、第 18 页）。",
+    "unanswerable": false
+  },
+  {
+    "id": 18,
+    "source": "paper5.pdf",
+    "page": 15,
+    "question": "paper5.pdf 的表 S3 中，分别用 SS 和 RS 工艺制备的未掺杂 BiCuSeO 的平均晶粒尺寸和致密度（bulk density）是多少？",
+    "answer": "SS 路线晶粒尺寸 520 ± 50 nm、致密度 94.2%；RS 路线晶粒尺寸 720 ± 70 nm、致密度 94.1%。",
+    "unanswerable": false
+  },
+  {
+    "id": 19,
+    "source": "无",
+    "page": 0,
+    "question": "这批文献中提到石墨烯增强铝基复合材料在 800 °C 下的拉伸强度是多少？",
+    "answer": "未提及（防幻觉测试题：5 篇文献均未涉及该材料）。",
+    "unanswerable": true
+  },
+  {
+    "id": 20,
+    "source": "无",
+    "page": 0,
+    "question": "paper4.pdf 中是否测试了 LAGP 固态电解质在 -40 °C 极低温下的循环寿命数据？",
+    "answer": "未提及（防幻觉测试题：paper4.pdf 未测试 -40 °C 极低温循环寿命）。",
+    "unanswerable": true
+  }
+]
